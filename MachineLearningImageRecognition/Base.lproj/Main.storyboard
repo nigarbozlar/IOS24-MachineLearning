@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="MachineLearningImageRecognition" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="select" translatesAutoresizingMaskIntoConstraints="NO" id="b8Z-8i-gFb">
+                                <rect key="frame" x="41" y="128" width="311" height="370"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="311" id="RFp-au-e5X"/>
+                                    <constraint firstAttribute="height" constant="370" id="sSG-8h-9mW"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bl7-CG-4Zp">
+                                <rect key="frame" x="41" y="682" width="311" height="73"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="73" id="efv-y1-6uT"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Change"/>
+                                <connections>
+                                    <action selector="changeClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="uSq-3l-IHQ"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UfF-mC-UNJ">
+                                <rect key="frame" x="41" y="506" width="311" height="183"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="183" id="1wl-sd-dKX"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="b8Z-8i-gFb" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="5Vh-wz-NF7"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="UfF-mC-UNJ" secondAttribute="bottom" constant="95" id="5iZ-Uf-fWh"/>
+                            <constraint firstItem="b8Z-8i-gFb" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="41" id="EaX-0M-pqv"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Bl7-CG-4Zp" secondAttribute="bottom" constant="29" id="KDa-5t-2zi"/>
+                            <constraint firstItem="UfF-mC-UNJ" firstAttribute="leading" secondItem="Bl7-CG-4Zp" secondAttribute="leading" id="LBP-sO-nOV"/>
+                            <constraint firstItem="b8Z-8i-gFb" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="10" id="NpE-2S-2CC"/>
+                            <constraint firstItem="b8Z-8i-gFb" firstAttribute="trailing" secondItem="UfF-mC-UNJ" secondAttribute="trailing" id="SaL-CX-qV4"/>
+                            <constraint firstItem="UfF-mC-UNJ" firstAttribute="top" secondItem="b8Z-8i-gFb" secondAttribute="bottom" constant="8" id="deE-VU-324"/>
+                            <constraint firstItem="b8Z-8i-gFb" firstAttribute="leading" secondItem="UfF-mC-UNJ" secondAttribute="leading" id="qfu-vO-uct"/>
+                            <constraint firstItem="UfF-mC-UNJ" firstAttribute="trailing" secondItem="Bl7-CG-4Zp" secondAttribute="trailing" id="vJb-Vf-j6W"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imageView" destination="b8Z-8i-gFb" id="txY-bx-qUa"/>
+                        <outlet property="resultLabel" destination="UfF-mC-UNJ" id="TIR-Aj-RZv"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="135.1145038167939" y="90.845070422535215"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="select" width="980" height="980"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
